@@ -29,10 +29,10 @@ def test_remove_from_cart_clears_badge(inventory):
     expect(inventory.badge).to_have_count(0)
 
 
-def test_cart_lists_added_item(inventory):
+def test_cart_lists_added_item(inventory, page):
     inventory.add("sauce-labs-onesie")
     inventory.open_cart()
-    assert inventory.names() == ["Sauce Labs Onesie"]
+    expect(page.locator(".inventory_item_name")).to_have_text(["Sauce Labs Onesie"])
 
 
 def test_product_details_page(inventory, page):

@@ -11,7 +11,7 @@ Environment: Chromium (Playwright), desktop 1280x800, tested 29 Nov 2026.
 - **Steps:** 1. Log in as `problem_user`. 2. Look at the product list.
 - **Expected:** Each of the 6 products shows its own picture.
 - **Actual:** All 6 products show the same image (`sl-404...jpg`).
-- **Evidence:** `docs/screenshots/bug001-same-image-for-all-products.png`
+- **Evidence:** `docs/screenshots/1-bug001-same-image-for-all-products.png`
 - **Test:** `test_BUG001_product_images_are_unique`
 
 ## BUG-002: "Remove" button does nothing on the product list
@@ -19,7 +19,7 @@ Environment: Chromium (Playwright), desktop 1280x800, tested 29 Nov 2026.
 - **Steps:** 1. Log in as `problem_user`. 2. Click "Add to cart" on Sauce Labs Backpack. 3. Click "Remove" on the same item.
 - **Expected:** The item leaves the cart and the cart badge disappears.
 - **Actual:** The cart badge still shows 1.
-- **Evidence:** `docs/screenshots/bug002-remove-button-does-nothing.png`
+- **Evidence:** `docs/screenshots/2-bug002-remove-button-does-nothing.png`
 - **Test:** `test_BUG002_remove_button_works_on_inventory`
 
 ## BUG-003: Last Name field in checkout loses what you type
